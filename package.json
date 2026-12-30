@@ -1,0 +1,12 @@
+{
+  "name": "vultiuli",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "tests/run.sh"
+  },
+  "devDependencies": {
+    "aws4fetch": "^1.0.20",
+    "supabase": "^3.8.0"
+  }
+}

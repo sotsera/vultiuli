@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+xcuserdata/
+
+# Keys
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.tmp.crt
+
+# Recordings and other people's data never go in this repository
+*.wav
+*.m4a
+*.flac
+*.caf
+*.mp3
+data/
+.wrangler/
+
+supabase/.temp/
+supabase/.branches/
